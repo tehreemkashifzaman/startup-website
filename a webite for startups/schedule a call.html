@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedule a call with us today. Fill in the details and select your preferred time. We look forward to connecting with you.">
+    <meta name="author" content="StartupBlink">
+    <meta name="keywords" content="schedule a call, call booking, appointments, meetings, calendar">
+    <title>Schedule a Call - StartupBlink</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fc;
+            color: #333;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Title */
+        h2 {
+            font-size: 36px;
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* Description */
+        .description {
+            font-size: 18px;
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        /* Form Styles */
+        .schedule-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .schedule-form input,
+        .schedule-form select,
+        .schedule-form textarea {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .schedule-form input[type="text"],
+        .schedule-form input[type="email"] {
+            height: 45px;
+        }
+
+        .schedule-form select {
+            height: 45px;
+        }
+
+        .schedule-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .schedule-form button {
+            background-color: #0073e6;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+        }
+
+        .schedule-form button:hover {
+            background-color: #005bb5;
+        }
+
+        /* Footer Section */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        footer a {
+            color: #0073e6;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 20px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .description {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Schedule a Call Section -->
+    <div class="container">
+        <h2>Schedule a Call with Us</h2>
+        <p class="description">We’re excited to connect with you! Please fill in the details below and select your preferred time slot for a call. We will confirm your appointment as soon as possible.</p>
+
+        <form action="submit-call.php" method="POST" class="schedule-form">
+            <!-- Name -->
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+            <!-- Email -->
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+
+            <!-- Phone Number -->
+            <label for="phone">Your Phone Number</label>
+            <input type="text" id="phone" name="phone" required placeholder="Enter your phone number (optional)">
+
+            <!-- Preferred Time -->
+            <label for="time">Preferred Time</label>
+            <select id="time" name="time" required>
+                <option value="">Select your preferred time</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+            </select>
+
+            <!-- Message -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your inquiry or reason for the call" required></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Schedule My Call</button>
+        </form>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2024 StartupBlink. All rights reserved. <br> For more information, visit our <a href="about.html">About</a> page.</p>
+    </footer>
+
+</body>
+</html>

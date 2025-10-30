@@ -1,0 +1,226 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+h1, h2, h3 {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #333;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #007bff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #333;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 1.1em;
+    display: inline-block;
+    width: auto;
+}
+
+nav a:hover {
+    background-color: #575757;
+}
+
+nav .logo {
+    float: left;
+    margin-left: 20px;
+}
+
+/* Logo Styles */
+.logo img {
+    height: 40px;
+}
+
+/* Hero Section */
+header {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-image: url('hero-image.jpg'); /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2em;
+    margin: 20px 0;
+}
+
+/* Hero Section */
+header {
+    position: relative;
+    width: 100%;
+    height: 600px; /* Adjust the height as needed */
+    background-image: url('./image1.jpg'); /* Add your image file path here */
+    background-size: cover; /* Ensures the image covers the entire section */
+    background-position: center; /* Centers the image */
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat; /* Prevents the background from repeating */
+}
+
+header .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centers the text vertically and horizontally */
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+    color: #f4f4f9;
+}
+
+header p {
+    font-size: 1.2em;
+    margin: 20px 0;
+    color: #f4f4f9e8;
+}
+
+/* Optional: Add a semi-transparent overlay to improve text visibility */
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background: rgba(0, 0, 0, 0.5); Semi-transparent black overlay */
+    z-index: 1; /* Ensures the overlay is behind the text */
+}
+
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Center the buttons within their container */
+section .cta-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+    max-width: 300px;  /* Limit button width */
+    width: auto;       /* Allow it to resize based on content */
+    text-align: center;  /* Center the text inside */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;  /* Center horizontally */
+}
+
+/* Button Hover Effects */
+.cta-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Startup Section */
+.startup-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.startup {
+    flex: 1 1 30%;
+    max-width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.startup img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .social-links a {
+    margin: 0 10px;
+    color: white;
+    font-size: 1.5em;
+    text-decoration: none;
+}
